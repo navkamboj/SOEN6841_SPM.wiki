@@ -1,1 +1,0 @@
-This folder maintains the learning journal through the course 
