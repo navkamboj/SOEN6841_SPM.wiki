@@ -4,7 +4,7 @@
 
 **Date:** [Insert Date]
 
-## **Key Concepts Learned:**
+ ## **Key Concepts Learned:**
 Summarize the main concepts covered in this week's sessions.
 Include any new terms, methodologies, or frameworks introduced.
 
